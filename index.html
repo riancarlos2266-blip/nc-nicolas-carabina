@@ -143,7 +143,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .step h4{margin:0 0 6px;font-size:16px}
 .step p{color:var(--muted);font-size:13px}
 .split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-.slot-foto{margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:linear-gradient(160deg,#123c26,#05080a)}
+.slot-foto{margin:0;position:relative;height:0;padding-top:125%;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:linear-gradient(160deg,#123c26,#05080a)}
 .slot-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .slot-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.05) 40%,rgba(5,8,10,.9))}
 .slot-foto figcaption{position:absolute;inset:auto 0 0 0;padding:22px;z-index:2;text-align:left}
@@ -171,7 +171,7 @@ footer a:hover{color:var(--gold2)}
 .lock:hover{color:var(--gold)!important}
 .lock svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2}
 .pratinho{position:fixed;right:clamp(10px,2vw,22px);bottom:92px;z-index:64;width:clamp(96px,11vw,130px);pointer-events:none;display:flex;flex-direction:column}
-.pratinho .disco{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 18px 34px -16px rgba(0,0,0,.85),0 0 0 5px rgba(18,16,12,.5);background:#0b1511;pointer-events:auto;cursor:pointer;will-change:transform;outline:none}
+.pratinho .disco{position:relative;width:100%;height:0;padding-top:100%;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 18px 34px -16px rgba(0,0,0,.85),0 0 0 5px rgba(18,16,12,.5);background:#0b1511;pointer-events:auto;cursor:pointer;will-change:transform;outline:none}
 .pratinho .disco:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .pratinho .disco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
 .pratinho .disco img.on{opacity:1}
@@ -185,7 +185,7 @@ footer a:hover{color:var(--gold2)}
 .wa-float svg{width:30px;height:30px;fill:#062d18}
 /* Pratinho giratório */
 .pratinho{position:fixed;right:14px;bottom:86px;z-index:64;width:clamp(88px,9vw,112px);text-decoration:none;color:var(--ink)}
-.pratinho .disco{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 18px 34px -16px rgba(0,0,0,.7),0 0 0 5px rgba(5,12,9,.8);background:#0b1a13;will-change:transform;transform:translateZ(0)}
+.pratinho .disco{position:relative;width:100%;height:0;padding-top:100%;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 18px 34px -16px rgba(0,0,0,.7),0 0 0 5px rgba(5,12,9,.8);background:#0b1a13;will-change:transform;transform:translateZ(0)}
 .pratinho .disco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
 .pratinho .disco img.on{opacity:1}
 .pratinho .legenda{margin-top:6px;background:rgba(5,12,9,.94);border:1px solid rgba(201,162,39,.45);border-radius:10px;padding:5px 7px;text-align:center;backdrop-filter:blur(4px)}

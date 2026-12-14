@@ -615,7 +615,7 @@ function links(){
  $("#c-ig").textContent="@"+CONFIG.instagram;
  $("#c-ig-btn").href=CONFIG.instagramUrl; $("#f-ig").href=CONFIG.instagramUrl;
  const _cwa=$("#c-wa");if(_cwa)_cwa.textContent=CONFIG.whatsappLabel;
- $("#f-wa").textContent="WhatsApp "+CONFIG.whatsappLabel;
+ const _fwa=$("#f-wa");if(_fwa)_fwa.textContent="Falar no WhatsApp";
  $("#c-city").textContent=CONFIG.city+" — "+CONFIG.state;
  if(CONFIG.groupUrl){$("#c-group").classList.remove("hide");$("#c-group-btn").href=CONFIG.groupUrl}
  $("#ano").textContent=new Date().getFullYear();

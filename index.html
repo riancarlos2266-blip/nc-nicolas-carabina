@@ -306,6 +306,7 @@ footer a:hover{color:var(--gold2)}
 <div class="contact-grid">
 <div class="cc"><b>WhatsApp</b><span id="c-wa">(17) 99625-5697</span><small>Atendimento e orçamentos</small><a class="btn btn-wa btn-sm" id="c-wa-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Abrir conversa</a></div>
 <div class="cc"><b>Instagram</b><span id="c-ig">@nc_mundodapesca</span><small>Novidades e pescarias</small><a class="btn btn-ghost btn-sm" id="c-ig-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Ver perfil</a></div>
+<div class="cc hide" id="c-group"><b>Grupo de ofertas</b><span>WhatsApp</span><small>Novidades e ofertas da loja</small><a class="btn btn-ghost btn-sm" id="c-group-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Entrar no grupo</a></div>
 <div class="cc"><b>Localização</b><span id="c-city">Fernandópolis — SP</span><small>Pedidos sob encomenda · retirada e entrega combinadas pelo WhatsApp</small></div>
 </div>
 </div>
@@ -514,6 +515,7 @@ function links(){
  $("#c-wa").textContent=CONFIG.whatsappLabel;
  $("#f-wa").textContent="WhatsApp "+CONFIG.whatsappLabel;
  $("#c-city").textContent=CONFIG.city+" — "+CONFIG.state;
+ if(CONFIG.groupUrl){$("#c-group").classList.remove("hide");$("#c-group-btn").href=CONFIG.groupUrl}
  $("#ano").textContent=new Date().getFullYear();
  $("#repo-label").textContent=CONFIG.github.owner+"/"+CONFIG.github.repo;
 }

@@ -847,6 +847,7 @@ function bindSite(){
  }
  window.addEventListener("scroll",rolou,{passive:true});
  window.addEventListener("resize",rolou);
+ setInterval(function(){ if(!lista.length||document.hidden||reduzido) return; mostra(idx+1); },4000);
 })();
 
 links();bindSite();gate();bindAdmin();loadProdutos();

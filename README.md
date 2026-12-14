@@ -4,6 +4,8 @@ Site estático (HTML + CSS + JS numa única página) da **NC Nicolas Carabina / 
 loja de artigos de pesca em Fernandópolis-SP. Publicado no GitHub Pages — não precisa de servidor.
 
 - Site: https://riancarlos2266-blip.github.io/nc-nicolas-carabina/
+- Peso: a primeira carga (HTML + catálogo + hero + logos) fica em ~195 KB; as fotos dos produtos
+  usam `loading="lazy"` e só baixam conforme a rolagem.
 - Catálogo: `produtos.json`
 - Fotos: `images/` (logos, hero, seção) e `images/produtos/` (uma foto por produto, em `.webp` + `.jpg`)
 
@@ -98,7 +100,11 @@ images/           logo-512 (webp/jpg), logo-160, hero, pescaria
 images/produtos/  uma foto .webp + .jpg por produto
 favicon.ico / favicon.png / images/logo-192.png
 robots.txt / sitemap.xml
+.nojekyll         diz ao GitHub Pages para servir os arquivos como estão (não apague)
 ```
+
+> Publicando uma versão nova: rode `git pull --rebase` antes do commit e **nunca** force-push —
+> o repositório tem histórico de commits feitos fora do painel.
 
 ## Ainda falta preencher
 

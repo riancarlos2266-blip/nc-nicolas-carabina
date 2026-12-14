@@ -52,6 +52,8 @@ nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1p
 nav.main a:hover::after{transform:scaleX(1)}
 .hd-actions{display:flex;align-items:center;gap:10px}
 .icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;position:relative;transition:.18s}
+.lock-lbl{display:none;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+@media(min-width:821px){#btn-lock-top.lock{width:auto;height:40px;border-radius:999px;padding:0 14px;display:flex;gap:7px;align-items:center;border-color:rgba(201,162,39,.45);color:var(--gold2)}}
 .icon-btn:hover{border-color:var(--gold);color:var(--gold2)}
 .icon-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .cart-count{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#171200;font-size:10px;font-weight:800;display:grid;place-items:center;padding:0 4px}
@@ -220,8 +222,9 @@ footer a:hover{color:var(--gold2)}
 <a href="#contato">Contato</a>
 </nav>
 <div class="hd-actions">
-<button class="icon-btn" id="btn-lock-top" title="Área da loja" aria-label="Área da loja — painel de produtos">
+<button class="icon-btn lock" id="btn-lock-top" title="Área da loja — painel de produtos" aria-label="Área da loja — painel de produtos">
 <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+<span class="lock-lbl">Área da loja</span>
 </button>
 <button class="icon-btn" id="btn-cart" aria-label="Carrinho">
 <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>

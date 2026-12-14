@@ -78,6 +78,22 @@ nav.main a:hover::after{transform:scaleX(1)}
 .hero-strip b{color:var(--gold)}
 .cats{padding-top:66px}
 .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
+/* refino */
+.card{border:1px solid rgba(201,162,39,.14);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.42);box-shadow:0 22px 46px -26px rgba(0,0,0,.85)}
+.card .ph{overflow:hidden;border-radius:14px 14px 0 0}
+.card .ph img{transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.045)}
+.btn{border-radius:999px}
+.btn-wa{box-shadow:0 12px 26px -16px rgba(37,211,102,.8)}
+.cc{border:1px solid rgba(201,162,39,.14);transition:border-color .2s ease}
+.cc:hover{border-color:rgba(201,162,39,.4)}
+.cc-wa{background:linear-gradient(150deg,rgba(37,211,102,.10),rgba(11,21,17,.9));border-color:rgba(37,211,102,.35)}
+.cc-wa .btn{margin-top:12px;align-self:flex-start;font-size:13px;padding:11px 18px}
+#produtos h2,#encomenda h2,#sobre h2,#contato h2{position:relative;padding-bottom:14px}
+#produtos h2::after,#encomenda h2::after,#sobre h2::after,#contato h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}.card:hover .ph img{transform:none}}
+
 .cat-grid .cat-card{padding:12px 13px}
 .cat-grid .cat-card small{display:none}
 .cat-grid .cat-card b{font-size:13.5px}
@@ -344,7 +360,7 @@ footer a:hover{color:var(--gold2)}
 <h2>Fale com a NC</h2>
 <p class="lead">Atendimento pelo WhatsApp, Instagram e retirada em Fernandópolis-SP.</p>
 <div class="contact-grid">
-<div class="cc"><b>WhatsApp</b><span id="c-wa">(17) 99625-5697</span><small>Atendimento e orçamentos</small><a class="btn btn-wa btn-sm" id="c-wa-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Abrir conversa</a></div>
+<div class="cc cc-wa"><b>WhatsApp</b><small>Atendimento e orçamentos direto com a loja</small><a class="btn btn-wa" id="c-wa-btn" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
 <div class="cc"><b>Instagram</b><span id="c-ig">@nc_mundodapesca</span><small>Novidades e pescarias</small><a class="btn btn-ghost btn-sm" id="c-ig-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Ver perfil</a></div>
 <div class="cc hide" id="c-group"><b>Grupo de ofertas</b><span>WhatsApp</span><small>Novidades e ofertas da loja</small><a class="btn btn-ghost btn-sm" id="c-group-btn" href="#" target="_blank" rel="noopener" style="margin-top:8px;align-self:flex-start">Entrar no grupo</a></div>
 <div class="cc"><b>Localização</b><span id="c-city">Fernandópolis — SP</span><small>Pedidos sob encomenda · retirada e entrega combinadas pelo WhatsApp</small></div>
@@ -366,8 +382,8 @@ footer a:hover{color:var(--gold2)}
 </div>
 <div>
 <h5>Contato</h5>
-<a id="f-wa" href="#" target="_blank" rel="noopener">WhatsApp (17) 99625-5697</a>
-<a id="f-ig" href="#" target="_blank" rel="noopener">Instagram @nc_mundodapesca</a>
+<a id="f-wa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+<a id="f-ig" href="#" target="_blank" rel="noopener">Instagram da loja</a>
 <a href="#contato">Fernandópolis — SP</a>
 </div>
 </div>
@@ -598,7 +614,7 @@ function links(){
  ["hd-wa","hero-wa","enc-wa","c-wa-btn","f-wa","float-wa"].forEach(id=>{const e=$("#"+id);if(e)e.href=geral});
  $("#c-ig").textContent="@"+CONFIG.instagram;
  $("#c-ig-btn").href=CONFIG.instagramUrl; $("#f-ig").href=CONFIG.instagramUrl;
- $("#c-wa").textContent=CONFIG.whatsappLabel;
+ const _cwa=$("#c-wa");if(_cwa)_cwa.textContent=CONFIG.whatsappLabel;
  $("#f-wa").textContent="WhatsApp "+CONFIG.whatsappLabel;
  $("#c-city").textContent=CONFIG.city+" — "+CONFIG.state;
  if(CONFIG.groupUrl){$("#c-group").classList.remove("hide");$("#c-group-btn").href=CONFIG.groupUrl}

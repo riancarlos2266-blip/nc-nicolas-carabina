@@ -77,7 +77,11 @@ nav.main a:hover::after{transform:scaleX(1)}
 .hero-strip span{display:flex;align-items:center;gap:8px}
 .hero-strip b{color:var(--gold)}
 .cats{padding-top:66px}
-.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:26px}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
+.cat-grid .cat-card{padding:12px 13px}
+.cat-grid .cat-card small{display:none}
+.cat-grid .cat-card b{font-size:13.5px}
+.cat-grid .cat-card .cnt{font-size:10px;margin-top:6px}
 .cat-card{border:1px solid var(--line);background:linear-gradient(160deg,rgba(18,60,38,.42),rgba(8,16,12,.6));border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:6px;transition:.18s;text-align:left}
 .cat-card:hover{border-color:rgba(201,162,39,.5);transform:translateY(-2px);background:linear-gradient(160deg,rgba(18,60,38,.6),rgba(8,16,12,.8))}
 .cat-card .num{font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:800}
@@ -160,7 +164,7 @@ footer a:hover{color:var(--gold2)}
 .wa-float:hover{transform:scale(1.06)}
 .wa-float svg{width:30px;height:30px;fill:#062d18}
 /* Pratinho giratório */
-.pratinho{position:fixed;right:16px;bottom:88px;z-index:64;width:clamp(98px,12vw,134px);text-decoration:none;color:var(--ink)}
+.pratinho{position:fixed;right:14px;bottom:86px;z-index:64;width:clamp(88px,9vw,112px);text-decoration:none;color:var(--ink)}
 .pratinho .disco{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 18px 34px -16px rgba(0,0,0,.7),0 0 0 5px rgba(5,12,9,.8);background:#0b1a13;will-change:transform;transform:translateZ(0)}
 .pratinho .disco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
 .pratinho .disco img.on{opacity:1}
@@ -290,7 +294,7 @@ footer a:hover{color:var(--gold2)}
 <div class="wrap">
 <span class="kicker">Catálogo</span>
 <h2>Nossas seções</h2>
-<p class="lead">Escolha uma seção para ver os produtos. Todo item é vendido sob encomenda: o preço é confirmado no atendimento e o prazo combinado com você.</p>
+<p class="lead">Todos os produtos já estão abertos aqui embaixo, seção por seção — não precisa clicar em nada para ver. Todo item é vendido sob encomenda: o preço é confirmado no atendimento e o prazo combinado com você.</p>
 <div class="cat-grid" id="cat-grid"></div>
 <div class="toolbar">
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Pesquisar produto (ex.: molinete, anzol, boia)" aria-label="Pesquisar produto"></label>

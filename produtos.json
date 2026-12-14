@@ -1,0 +1,512 @@
+[
+ {
+  "id": "molinete-daiwa-freams-2500",
+  "nome": "Molinete Daiwa Freams 2500",
+  "categoria": "molinete",
+  "descricao": "Molinete frontal com freio dianteiro ajustável, indicado para arremessos leves e médios em rios, represas e pesqueiros. Corpo compacto e recolhimento macio, combina com varas de ação média.",
+  "preco": "",
+  "foto": "images/produtos/molinete-daiwa-freams-2500.webp",
+  "fotoJpg": "images/produtos/molinete-daiwa-freams-2500.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Daiwa_frearm_2500_4.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-abu-garcia-abumatic",
+  "nome": "Molinete Abu Garcia Abumatic (tampão)",
+  "categoria": "molinete",
+  "descricao": "Molinete de tampão (spincast): você arremessa apertando o botão no corpo, sem abrir o arco da linha. É o modelo mais simples para quem está começando ou pesca com criança, porque quase não embaraça.",
+  "preco": "",
+  "foto": "images/produtos/molinete-abu-garcia-abumatic.webp",
+  "fotoJpg": "images/produtos/molinete-abu-garcia-abumatic.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Abu_Garcia_Abumatic_spincast_reel.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-frontal-3000",
+  "nome": "Molinete frontal 3000",
+  "categoria": "molinete",
+  "descricao": "Molinete frontal de tamanho 3000, com carretel raso que aceita linha fina. Serve para pesca de arremesso com iscas leves em represa, rio e pesqueiro.",
+  "preco": "",
+  "foto": "images/produtos/molinete-frontal-3000.webp",
+  "fotoJpg": "images/produtos/molinete-frontal-3000.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Spinning_fishing_reel_without_line.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-frontal-4000",
+  "nome": "Molinete frontal 4000",
+  "categoria": "molinete",
+  "descricao": "Molinete frontal de tamanho 4000, com freio dianteiro forte e maior capacidade de linha. É para peixes de porte e pesqueiro, onde é preciso recolher rápido sem perder o peixe.",
+  "preco": "",
+  "foto": "images/produtos/molinete-frontal-4000.webp",
+  "fotoJpg": "images/produtos/molinete-frontal-4000.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_30.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-2500-manivela",
+  "nome": "Molinete 2500 com manivela em EVA",
+  "categoria": "molinete",
+  "descricao": "Molinete frontal 2500 com manivela em EVA, material que não escorrega com a mão molhada. Tamanho versátil para jornadas longas de pesca em rio e represa.",
+  "preco": "",
+  "foto": "images/produtos/molinete-2500-manivela.webp",
+  "fotoJpg": "images/produtos/molinete-2500-manivela.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_reel.jpg",
+   "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-abu-garcia-ambassadeur",
+  "nome": "Carretilha Abu Garcia Ambassadeur",
+  "categoria": "carretilha",
+  "descricao": "Carretilha redonda de perfil clássico, com corpo em metal e freio centrífugo. É a carretilha tradicional de arremesso e de pesca de fundo, conhecida pela resistência.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-abu-garcia-ambassadeur.webp",
+  "fotoJpg": "images/produtos/carretilha-abu-garcia-ambassadeur.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Abu_Garcia_Ambassadeur_baitcasting_reel.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-marimer-shina-6600",
+  "nome": "Carretilha Marimer Shina 6600",
+  "categoria": "carretilha",
+  "descricao": "Carretilha de perfil baixo, com carretel exposto e manivela dupla. Leve para arremessar iscas artificiais o dia inteiro e rápida para recolher a linha.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-marimer-shina-6600.webp",
+  "fotoJpg": "images/produtos/carretilha-marimer-shina-6600.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 3.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_reel_Marimer_Shina_6600_near_Kralice_pond_near_Horn%C3%AD_Lhotice,_Kralice_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+   "texto": "Wikimedia Commons · CC BY 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-abu-3000",
+  "nome": "Carretilha Abu 3000",
+  "categoria": "carretilha",
+  "descricao": "Carretilha redonda com estrela de freio no corpo e acabamento em madeira e metal, no estilo clássico. Boa para arremesso com iscas de meia água e para quem gosta de equipamento tradicional.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-abu-3000.webp",
+  "fotoJpg": "images/produtos/carretilha-abu-3000.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1965_fishing_reeel_ABU_3000_Svaengsta_Sweden.jpg",
+   "texto": "Wikimedia Commons · CC BY 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-perfil-baixo",
+  "nome": "Carretilha de perfil baixo",
+  "categoria": "carretilha",
+  "descricao": "Carretilha de perfil baixo e corpo compacto: o freio fica no corpo, perto do polegar, o que facilita controlar a isca artificial em rios e represas.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-perfil-baixo.webp",
+  "fotoJpg": "images/produtos/carretilha-perfil-baixo.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carrete_de_pesca.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "varas-e-carretilha",
+  "nome": "Conjunto vara e carretilha",
+  "categoria": "varas-linhas",
+  "descricao": "Conjunto de vara com carretilha já montada e linha passada, pronto para pescar. Serve para quem quer começar sem escolher peça por peça — a loja combina o tamanho da vara com o tipo de pesca.",
+  "preco": "",
+  "foto": "images/produtos/varas-e-carretilha.webp",
+  "fotoJpg": "images/produtos/varas-e-carretilha.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:24LakeVesFD_TRW3000_(3665125743).jpg",
+   "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "vara-molinete",
+  "nome": "Vara com molinete montado",
+  "categoria": "varas-linhas",
+  "descricao": "Vara de pesca com molinete montado, para arremesso em pesqueiro e represa. Conjunto leve, indicado para iscas naturais e artificiais pequenas.",
+  "preco": "",
+  "foto": "images/produtos/vara-molinete.webp",
+  "fotoJpg": "images/produtos/vara-molinete.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_20.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "vara-molinete-lago",
+  "nome": "Vara para molinete",
+  "categoria": "varas-linhas",
+  "descricao": "Vara para molinete com passadores resistentes e cabo confortável, para arremesso em rios e lagos. Peça única, para montar ou substituir a sua vara.",
+  "preco": "",
+  "foto": "images/produtos/vara-molinete-lago.webp",
+  "fotoJpg": "images/produtos/vara-molinete-lago.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_rods_%26_reels,_Mahamaya_Lake_(02).jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "linha-monofilamento-cristal",
+  "nome": "Linha monofilamento cristal",
+  "categoria": "varas-linhas",
+  "descricao": "Linha monofilamento transparente, com elasticidade que absorve o tranco da fisgada. Boa para montagens leves e médias e para pescar em pesqueiro.",
+  "preco": "",
+  "foto": "images/produtos/linha-monofilamento-cristal.webp",
+  "fotoJpg": "images/produtos/linha-monofilamento-cristal.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Clear_Fishing_Line.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "linha-multifilamento",
+  "nome": "Linha multifilamento",
+  "categoria": "varas-linhas",
+  "descricao": "Linha multifilamento: vários fios trançados, praticamente sem elasticidade, para arremesso longo e pesca em correnteza. Deixa você sentir a isca trabalhando.",
+  "preco": "",
+  "foto": "images/produtos/linha-multifilamento.webp",
+  "fotoJpg": "images/produtos/linha-multifilamento.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_line_and_bobbin_stuck_on_tree_at_Douthat_State_Park_(18332620403).jpg",
+   "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "anzol-simples",
+  "nome": "Anzol simples",
+  "categoria": "anzois",
+  "descricao": "Anzol de haste reta com farpa na ponta, o mais usado na pesca de fundo com isca natural (minhoca, camarão, massa). Disponível em várias numerações — consulte a que serve na sua isca.",
+  "preco": "",
+  "foto": "images/produtos/anzol-simples.webp",
+  "fotoJpg": "images/produtos/anzol-simples.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fish-hook.JPG",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "kit-anzois-curvos",
+  "nome": "Kit anzóis curvos",
+  "categoria": "anzois",
+  "descricao": "Conjunto de anzóis de haste curva, que costumam fisgar no canto da boca do peixe. Boa escolha quando a ideia é soltar o peixe depois da foto.",
+  "preco": "",
+  "foto": "images/produtos/kit-anzois-curvos.webp",
+  "fotoJpg": "images/produtos/kit-anzois-curvos.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FishHooks.JPG",
+   "texto": "Wikimedia Commons · Public domain"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "anzol-triplo",
+  "nome": "Anzol triplo",
+  "categoria": "anzois",
+  "descricao": "Anzol triplo para substituir a garatéia das iscas artificiais. As três pontas aumentam a chance de fisgar, principalmente em iscas de superfície.",
+  "preco": "",
+  "foto": "images/produtos/anzol-triplo.webp",
+  "fotoJpg": "images/produtos/anzol-triplo.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 2.5",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_hooks_on_white_surface.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "anzol-triplo-n2",
+  "nome": "Anzol triplo nº 2",
+  "categoria": "anzois",
+  "descricao": "Anzol triplo em numeração pequena, para iscas leves de superfície e plugs curtos. Substitui a garatéia quando ela enferruja ou perde o fio.",
+  "preco": "",
+  "foto": "images/produtos/anzol-triplo-n2.webp",
+  "fotoJpg": "images/produtos/anzol-triplo-n2.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 2.5",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:TrebleHook.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boia-cevadeira",
+  "nome": "Boia cevadeira",
+  "categoria": "castores-boias",
+  "descricao": "Boia cevadeira: a massa de ceva vai no suporte e se solta no ponto de pesca, atraindo o peixe para perto do anzol. Usada para segurar o cardume no lugar certo.",
+  "preco": "",
+  "foto": "images/produtos/boia-cevadeira.webp",
+  "fotoJpg": "images/produtos/boia-cevadeira.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 4.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_float.jpg",
+   "texto": "Wikimedia Commons · CC BY 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boia-controle-direcao",
+  "nome": "Boia com controle de direção",
+  "categoria": "castores-boias",
+  "descricao": "Boia com direcionamento, com formato que ajuda a controlar para onde a linha vai no arremesso, mesmo com vento lateral. Útil em rio largo e represa aberta.",
+  "preco": "",
+  "foto": "images/produtos/boia-controle-direcao.webp",
+  "fotoJpg": "images/produtos/boia-controle-direcao.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 3.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_Floats_with_Dirction_Control.JPG",
+   "texto": "Wikimedia Commons · CC BY 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "kit-boias-coloridas",
+  "nome": "Kit de boias coloridas",
+  "categoria": "castores-boias",
+  "descricao": "Conjunto de boias em cores variadas. As cores fortes ajudam a enxergar a fisgada de longe, em dias de sol e em água escura.",
+  "preco": "",
+  "foto": "images/produtos/kit-boias-coloridas.webp",
+  "fotoJpg": "images/produtos/kit-boias-coloridas.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 2.5",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floaters(fishing).JPG",
+   "texto": "Wikimedia Commons · CC BY 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boias-longas",
+  "nome": "Boias longas de rio",
+  "categoria": "castores-boias",
+  "descricao": "Boias de haste longa para rio e correnteza: a antena alta continua visível acima da água mesmo quando a linha é levada pela corrente.",
+  "preco": "",
+  "foto": "images/produtos/boias-longas.webp",
+  "fotoJpg": "images/produtos/boias-longas.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 2.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floats_(18937664341).jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boias-agua-doce",
+  "nome": "Boias para água doce",
+  "categoria": "castores-boias",
+  "descricao": "Boias leves para represa e pesqueiro, com antena colorida. Boas para iscas pequenas e água calma, onde a boia precisa marcar qualquer toque.",
+  "preco": "",
+  "foto": "images/produtos/boias-agua-doce.webp",
+  "fotoJpg": "images/produtos/boias-agua-doce.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Freshwater_fishing_floats.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boias-artesanais",
+  "nome": "Boias de cortiça",
+  "categoria": "castores-boias",
+  "descricao": "Boias de cortiça no estilo tradicional, para montagem de boleio em rio e lagoa. Leves, fáceis de ajustar na linha e de trocar de posição.",
+  "preco": "",
+  "foto": "images/produtos/boias-artesanais.webp",
+  "fotoJpg": "images/produtos/boias-artesanais.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floats.jpg",
+   "texto": "Wikimedia Commons · Public domain"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "caixa-de-pesca",
+  "nome": "Caixa de pesca",
+  "categoria": "caixas-acessorios",
+  "descricao": "Caixa de pesca com tampa e fecho, para levar anzóis, giradores, chumbadas e pequenos acessórios separados. Cabe na mochila e evita que tudo se espalhe.",
+  "preco": "",
+  "foto": "images/produtos/caixa-de-pesca.webp",
+  "fotoJpg": "images/produtos/caixa-de-pesca.jpg",
+  "credito": {
+   "autor": "jasonippolito",
+   "licenca": "by",
+   "fonte": "Flickr",
+   "pagina": "https://www.flickr.com/photos/25481746@N03/3636403127",
+   "texto": "jasonippolito · Flickr · by"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "caixa-organizadora",
+  "nome": "Caixa organizadora de pesca",
+  "categoria": "caixas-acessorios",
+  "descricao": "Caixa organizadora com divisórias internas: cada compartimento guarda um tipo de isca, anzol ou chumbada. Você acha o que quer sem virar o material todo.",
+  "preco": "",
+  "foto": "images/produtos/caixa-organizadora.webp",
+  "fotoJpg": "images/produtos/caixa-organizadora.jpg",
+  "credito": {
+   "autor": "Spring Dew",
+   "licenca": "by",
+   "fonte": "Flickr",
+   "pagina": "https://www.flickr.com/photos/32959686@N00/45538324",
+   "texto": "Spring Dew · Flickr · by"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "bolsa-de-pesca",
+  "nome": "Bolsa de pesca",
+  "categoria": "caixas-acessorios",
+  "descricao": "Bolsa de pesca com alça e compartimentos, para transportar caixas, linhas e acessórios numa peça só. Prática para quem caminha até o ponto de pesca.",
+  "preco": "",
+  "foto": "images/produtos/bolsa-de-pesca.webp",
+  "fotoJpg": "images/produtos/bolsa-de-pesca.jpg",
+  "credito": {
+   "autor": "midnightcomm",
+   "licenca": "by",
+   "fonte": "Flickr",
+   "pagina": "https://www.flickr.com/photos/35456333@N00/603395808",
+   "texto": "midnightcomm · Flickr · by"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "caixa-para-boias",
+  "nome": "Caixa para boias",
+  "categoria": "caixas-acessorios",
+  "descricao": "Estojo com suportes para boias, que protege as antenas e evita que as linhas se enrolem umas nas outras dentro da caixa.",
+  "preco": "",
+  "foto": "images/produtos/caixa-para-boias.webp",
+  "fotoJpg": "images/produtos/caixa-para-boias.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_floats.png",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "desenganchador",
+  "nome": "Desenganchador de anzol",
+  "categoria": "caixas-acessorios",
+  "descricao": "Alicate desenganchador: prende o anzol e retira com segurança, sem furar a mão e sem machucar o peixe. Item pequeno que faz diferença na hora da fisgada.",
+  "preco": "",
+  "foto": "images/produtos/desenganchador.webp",
+  "fotoJpg": "images/produtos/desenganchador.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 2.5",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Angeln_zubehoer_hackenloeser_01.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "caixa-termica-acessorios",
+  "nome": "Caixa de acessórios com boias",
+  "categoria": "caixas-acessorios",
+  "descricao": "Caixa de acessórios com boias e itens pequenos de montagem, para levar na mochila e ter reposição à mão sem abrir várias caixas.",
+  "preco": "",
+  "foto": "images/produtos/caixa-termica-acessorios.webp",
+  "fotoJpg": "images/produtos/caixa-termica-acessorios.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "fonte": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:37LakeVesFD_TRW3057_(3665930524).jpg",
+   "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ }
+]

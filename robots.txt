@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riancarlos2266-blip.github.io/nc-nicolas-carabina/sitemap.xml

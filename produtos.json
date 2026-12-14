@@ -238,6 +238,40 @@
   "sobEncomenda": true
  },
  {
+  "id": "carretilha-guia-linha",
+  "nome": "Carretilha com guia de linha",
+  "categoria": "carretilha",
+  "descricao": "Carretilha de perfil baixo com guia de linha na saída do carretel, que reduz atrito no arremesso. Boa para iscas leves e para linha fina.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-guia-linha.webp",
+  "fotoJpg": "images/produtos/carretilha-guia-linha.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_22.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-arrasto",
+  "nome": "Carretilha de arrasto",
+  "categoria": "carretilha",
+  "descricao": "Carretilha de corpo redondo com carretel fundo, para pesca de espera e de fundo. Aguenta linha mais grossa e peixe de porte.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-arrasto.webp",
+  "fotoJpg": "images/produtos/carretilha-arrasto.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Heyerdahl_2016-01-06_(Unsplash).jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
   "id": "varas-e-carretilha",
   "nome": "Conjunto vara e carretilha",
   "categoria": "varas-linhas",

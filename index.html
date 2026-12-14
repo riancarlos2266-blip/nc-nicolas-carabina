@@ -112,6 +112,10 @@ nav.main a:hover::after{transform:scaleX(1)}
 .chip{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#c7d2cb;transition:.16s;white-space:nowrap}
 .chip:hover,.chip.on{background:rgba(201,162,39,.14);border-color:rgba(201,162,39,.6);color:var(--gold2)}
 .cat-block{margin-top:44px;scroll-margin-top:96px}
+.cat-head{align-items:baseline;margin:34px 0 14px}
+.cat-head h3{font-size:clamp(18px,2.4vw,24px);letter-spacing:.02em}
+.cat-head h3::before{content:"";display:inline-block;width:6px;height:6px;margin-right:9px;vertical-align:middle;border-radius:50%;background:var(--gold)}
+.cat-head span{font-size:11.5px}
 .cat-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
 .cat-head h3{font-size:clamp(19px,2.4vw,26px);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .cat-head span{color:var(--muted);font-size:12px;letter-spacing:.06em}
@@ -309,9 +313,8 @@ footer a:hover{color:var(--gold2)}
 <section class="cats" id="produtos">
 <div class="wrap">
 <span class="kicker">Catálogo</span>
-<h2>Nossas seções</h2>
-<p class="lead">Todos os produtos já estão abertos aqui embaixo, seção por seção — não precisa clicar em nada para ver. Todo item é vendido sob encomenda: o preço é confirmado no atendimento e o prazo combinado com você.</p>
-<div class="cat-grid" id="cat-grid"></div>
+<h2>Nossos produtos</h2>
+<p class="lead">Tudo aberto, seção por seção — é só rolar. Todo item é vendido sob encomenda: preço e prazo são confirmados no atendimento.</p>
 <div class="toolbar">
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Pesquisar produto (ex.: molinete, anzol, boia)" aria-label="Pesquisar produto"></label>
 <div class="chips" id="chips"></div>
@@ -527,7 +530,7 @@ function render(){
  const cats=CATS.map(c=>({...c,n:S.produtos.filter(p=>p.categoria===c.id).length}));
  const chipHtml=`<button class="chip ${S.cat===""?"on":""}" data-cat="">Tudo</button>`+cats.filter(c=>c.n).map(c=>`<button class="chip ${S.cat===c.id?"on":""}" data-cat="${c.id}">${esc(c.nome)}</button>`).join("");
  $("#chips").innerHTML=chipHtml;
- $("#cat-grid").innerHTML=cats.map((c,i)=>`<a class="cat-card" href="#sec-${c.id}"><span class="num">0${i+1}</span><b>${esc(c.nome)}</b><small>${esc(descCat(c.id))}</small><span class="cnt">${c.n} ${c.n===1?"item":"itens"}</span></a>`).join("");
+
  const q=S.q.trim().toLowerCase();
  let html="";let ncard=0;
  cats.forEach(c=>{

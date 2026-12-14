@@ -6,7 +6,7 @@ loja de artigos de pesca em Fernandópolis-SP. Publicado no GitHub Pages — nã
 - Site: https://riancarlos2266-blip.github.io/nc-nicolas-carabina/
 - Peso: a primeira carga (HTML + catálogo + hero + logos) fica em ~195 KB; as fotos dos produtos
   usam `loading="lazy"` e só baixam conforme a rolagem.
-- Catálogo: `produtos.json`
+- Catálogo: `produtos.json` (46 itens em 6 seções)
 - Fotos: `images/` (logos, hero, seção) e `images/produtos/` (uma foto por produto, em `.webp` + `.jpg`)
 
 ## Como o site funciona
@@ -81,6 +81,16 @@ No topo do painel:
 - suba o arquivo (e as fotos) pelo próprio GitHub, em “Add file → Upload files”.
 
 Assim o painel nunca deixa você travado.
+
+## Detalhes de layout
+
+- **Pratinho giratório** (canto inferior direito): mostra 4 produtos em foto, trocando conforme a
+  rolagem, com o nome embaixo. Clicando no disco você vai para o produto; a legenda abre o
+  WhatsApp daquele item. No celular ele fica menor e o botão do WhatsApp passa para a esquerda.
+- **Hero**: a logo grande com o título “NC Nicolas Carabina – Tudo para sua pescaria!” por cima.
+- **Foto do “menino com o peixe”**: bloco reservado na seção Sobre, proporção 4:5, com o texto
+  “Quem pesca aqui, volta.” por cima. Para trocar, substitua o arquivo
+  `images/menino-peixe.webp` (e o `.jpg`) pela foto nova — o layout se ajusta sozinho.
 
 ## Fotos e créditos
 

@@ -51,18 +51,18 @@
   "sobEncomenda": true
  },
  {
-  "id": "molinete-frontal-4000",
-  "nome": "Molinete frontal 4000",
+  "id": "molinete-gh7000",
+  "nome": "Molinete GH7000 preto/dourado",
   "categoria": "molinete",
-  "descricao": "Molinete frontal de tamanho 4000, com freio dianteiro forte e maior capacidade de linha. É para peixes de porte e pesqueiro, onde é preciso recolher rápido sem perder o peixe.",
+  "descricao": "Molinete de tamanho 7000, nas cores preto e dourado, com carretel grande e freio forte para peixes de porte em pesqueiro e represa. Aceita linhas de maior bitola e é indicado para varas médias e pesadas.",
   "preco": "",
-  "foto": "images/produtos/molinete-frontal-4000.webp",
-  "fotoJpg": "images/produtos/molinete-frontal-4000.jpg",
+  "foto": "images/produtos/molinete-gh7000.webp",
+  "fotoJpg": "images/produtos/molinete-gh7000.jpg",
   "credito": {
    "autor": "Wikimedia Commons",
-   "licenca": "CC0",
    "fonte": "Wikimedia Commons",
-   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_30.jpg",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Heyerdahl_2016-01-06_(Unsplash).jpg",
    "texto": "Wikimedia Commons · CC0"
   },
   "sobEncomenda": true
@@ -81,6 +81,57 @@
    "fonte": "Wikimedia Commons",
    "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_reel.jpg",
    "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-shakespeare",
+  "nome": "Molinete Shakespeare frontal",
+  "categoria": "molinete",
+  "descricao": "Molinete frontal com corpo em grafite e arco de arame, no estilo clássico. Bom para pesca de arremesso com iscas leves e para quem gosta de equipamento simples de manter.",
+  "preco": "",
+  "foto": "images/produtos/molinete-shakespeare.webp",
+  "fotoJpg": "images/produtos/molinete-shakespeare.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_21.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-6000",
+  "nome": "Molinete 6000 dourado",
+  "categoria": "molinete",
+  "descricao": "Molinete de tamanho 6000, com carretel fundo e freio dianteiro forte. Indicado para varas médias e peixes de porte em pesqueiro e represa.",
+  "preco": "",
+  "foto": "images/produtos/molinete-6000.webp",
+  "fotoJpg": "images/produtos/molinete-6000.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:4501b_Blue_Marlin_-_an_even_match_(35733917566).jpg",
+   "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "molinete-2000",
+  "nome": "Molinete 2000 para vara leve",
+  "categoria": "molinete",
+  "descricao": "Molinete 2000, compacto e leve, para varas finas e iscas pequenas. Ótimo para pesqueiro, rio pequeno e para quem pesca o dia todo sem cansar o braço.",
+  "preco": "",
+  "foto": "images/produtos/molinete-2000.webp",
+  "fotoJpg": "images/produtos/molinete-2000.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_3000_sized_spinning_reel.jpg",
+   "texto": "Wikimedia Commons · CC0"
   },
   "sobEncomenda": true
  },
@@ -153,6 +204,40 @@
   "sobEncomenda": true
  },
  {
+  "id": "carretilha-perfil-baixo-100",
+  "nome": "Carretilha de perfil baixo 100",
+  "categoria": "carretilha",
+  "descricao": "Carretilha de perfil baixo com carretel exposto e freio no corpo, para iscas artificiais leves. Fácil de controlar no arremesso e de ajustar com o polegar.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-perfil-baixo-100.webp",
+  "fotoJpg": "images/produtos/carretilha-perfil-baixo-100.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Baitcaster.jpeg",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "carretilha-abu-6500",
+  "nome": "Carretilha Abu Garcia 6500",
+  "categoria": "carretilha",
+  "descricao": "Carretilha redonda de perfil clássico, com corpo em metal e freio centrífugo. Indicada para arremesso longo e pesca de fundo com iscas maiores.",
+  "preco": "",
+  "foto": "images/produtos/carretilha-abu-6500.webp",
+  "fotoJpg": "images/produtos/carretilha-abu-6500.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Abu_Garcia_Ambassadeur_baitcasting_reel.jpg",
+   "texto": "Wikimedia Commons · CC0"
+  },
+  "sobEncomenda": true
+ },
+ {
   "id": "varas-e-carretilha",
   "nome": "Conjunto vara e carretilha",
   "categoria": "varas-linhas",
@@ -205,9 +290,9 @@
  },
  {
   "id": "linha-monofilamento-cristal",
-  "nome": "Linha monofilamento cristal",
+  "nome": "Linha Pesca Brasil Aquática Invisible 4 (500 m)",
   "categoria": "varas-linhas",
-  "descricao": "Linha monofilamento transparente, com elasticidade que absorve o tranco da fisgada. Boa para montagens leves e médias e para pescar em pesqueiro.",
+  "descricao": "Linha de monofilamento transparente em carretel de 500 metros, para montagens leves e médias. A cor invisível disfarça a linha na água e a elasticidade ajuda a absorver o tranco da fisgada. A bitola é escolhida no atendimento.",
   "preco": "",
   "foto": "images/produtos/linha-monofilamento-cristal.webp",
   "fotoJpg": "images/produtos/linha-monofilamento-cristal.jpg",
@@ -234,6 +319,57 @@
    "fonte": "Wikimedia Commons",
    "pagina": "https://commons.wikimedia.org/wiki/File:Fishing_line_and_bobbin_stuck_on_tree_at_Douthat_State_Park_(18332620403).jpg",
    "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "vara-daisen-kitsune",
+  "nome": "Vara de carretilha Daisen Kitsune 5'8\"",
+  "categoria": "varas-linhas",
+  "descricao": "Vara de carretilha de 5'8\" (cerca de 1,73 m), curta e leve, pensada para arremesso preciso com iscas artificiais em rio e represa. Combina com carretilha de perfil baixo e linha fina.",
+  "preco": "",
+  "foto": "images/produtos/vara-daisen-kitsune.webp",
+  "fotoJpg": "images/produtos/vara-daisen-kitsune.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hand_holding_fishing_rod_20170607.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "vara-molinete-6",
+  "nome": "Vara de molinete 6'0\"",
+  "categoria": "varas-linhas",
+  "descricao": "Vara de 6 pés para molinete, com ação média e passadores resistentes. Serve para arremesso em rio, represa e pesqueiro com iscas naturais e artificiais.",
+  "preco": "",
+  "foto": "images/produtos/vara-molinete-6.webp",
+  "fotoJpg": "images/produtos/vara-molinete-6.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2008%E5%B9%B4%E5%93%88%E5%B7%B4%E6%B2%B3%E6%B8%A1%E5%8F%A36%E6%9C%88%E9%92%93%E9%B1%BC%E4%BD%99%E5%8D%8E%E5%B3%B0_-_panoramio_(1).jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "vara-carretilha-63",
+  "nome": "Vara de carretilha 6'3\"",
+  "categoria": "varas-linhas",
+  "descricao": "Vara de 6'3\" para carretilha, com cabo longo e boa sensibilidade na ponta. Ideal para trabalhar iscas artificiais e fisgar com firmeza.",
+  "preco": "",
+  "foto": "images/produtos/vara-carretilha-63.webp",
+  "fotoJpg": "images/produtos/vara-carretilha-63.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2011-04-23_Portugal_459_-_Lisboa_(5695331249).jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 2.0"
   },
   "sobEncomenda": true
  },
@@ -302,6 +438,40 @@
    "fonte": "Wikimedia Commons",
    "pagina": "https://commons.wikimedia.org/wiki/File:TrebleHook.jpg",
    "texto": "Wikimedia Commons · CC BY-SA 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "anzol-empate",
+  "nome": "Anzol de empate",
+  "categoria": "anzois",
+  "descricao": "Anzol de empate, com olho fechado para amarrar a linha com nó de empate. Usado em montagens de fundo e em iscas naturais maiores.",
+  "preco": "",
+  "foto": "images/produtos/anzol-empate.webp",
+  "fotoJpg": "images/produtos/anzol-empate.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fish_hook_(YS)_(1).JPG",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "kit-anzois-variados",
+  "nome": "Kit anzóis variados",
+  "categoria": "anzois",
+  "descricao": "Conjunto com anzóis de numerações e formatos diferentes, para ter reposição na hora. Cobre pesca de fundo, de espera e montagens com isca natural.",
+  "preco": "",
+  "foto": "images/produtos/kit-anzois-variados.webp",
+  "fotoJpg": "images/produtos/kit-anzois-variados.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fish_hook_(YS)_(2).JPG",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
   },
   "sobEncomenda": true
  },
@@ -408,6 +578,74 @@
   "sobEncomenda": true
  },
  {
+  "id": "kit-boias-pesqueiro",
+  "nome": "Kit de boias para pesqueiro",
+  "categoria": "castores-boias",
+  "descricao": "Conjunto de boias de vários tamanhos e cores, para ajustar a montagem ao tipo de peixe e à profundidade do pesqueiro.",
+  "preco": "",
+  "foto": "images/produtos/kit-boias-pesqueiro.webp",
+  "fotoJpg": "images/produtos/kit-boias-pesqueiro.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.5",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floaters(fishing).JPG",
+   "texto": "Wikimedia Commons · CC BY 2.5"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boias-boleio-coloridas",
+  "nome": "Boias de boleio coloridas",
+  "categoria": "castores-boias",
+  "descricao": "Boias de boleio com corpo alongado e cores fortes, para pesca de superfície. A ponta colorida marca a fisgada de longe.",
+  "preco": "",
+  "foto": "images/produtos/boias-boleio-coloridas.webp",
+  "fotoJpg": "images/produtos/boias-boleio-coloridas.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "Public domain",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floats.jpg",
+   "texto": "Wikimedia Commons · Public domain"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boias-fundo",
+  "nome": "Boias para pesca de fundo",
+  "categoria": "castores-boias",
+  "descricao": "Boias para montagem de fundo, com haste e antena fina. Boas para pescar com isca natural em rio de correnteza moderada.",
+  "preco": "",
+  "foto": "images/produtos/boias-fundo.webp",
+  "fotoJpg": "images/produtos/boias-fundo.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Freshwater_fishing_floats.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 3.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "boia-tradicional",
+  "nome": "Boia tradicional de cortiça",
+  "categoria": "castores-boias",
+  "descricao": "Boia de cortiça no estilo tradicional, para boleio em rio e lagoa. Leve, fácil de ajustar na linha e de trocar de lugar.",
+  "preco": "",
+  "foto": "images/produtos/boia-tradicional.webp",
+  "fotoJpg": "images/produtos/boia-tradicional.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Flotteur_de_p%C3%AAche_11-o.lau-F055.LA1073.jpg",
+   "texto": "Wikimedia Commons · CC BY-SA 4.0"
+  },
+  "sobEncomenda": true
+ },
+ {
   "id": "caixa-de-pesca",
   "nome": "Caixa de pesca",
   "categoria": "caixas-acessorios",
@@ -506,6 +744,40 @@
    "fonte": "Wikimedia Commons",
    "pagina": "https://commons.wikimedia.org/wiki/File:37LakeVesFD_TRW3057_(3665930524).jpg",
    "texto": "Wikimedia Commons · CC BY 2.0"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "alicate-multiuso",
+  "nome": "Alicate multiuso de pesca",
+  "categoria": "caixas-acessorios",
+  "descricao": "Alicate multiuso com corte de linha, prensa de anzol e chave de boca pequena. Resolve os ajustes na beira da água sem precisar de outra ferramenta.",
+  "preco": "",
+  "foto": "images/produtos/alicate-multiuso.webp",
+  "fotoJpg": "images/produtos/alicate-multiuso.jpg",
+  "credito": {
+   "autor": "alexkerhead",
+   "fonte": "Flickr",
+   "licenca": "by",
+   "pagina": "https://www.flickr.com/photos/26354629@N02/43354907701",
+   "texto": "alexkerhead · Flickr · by"
+  },
+  "sobEncomenda": true
+ },
+ {
+  "id": "porta-vara",
+  "nome": "Porta-vara / carrinho de pesca",
+  "categoria": "caixas-acessorios",
+  "descricao": "Suporte com rodas para levar varas montadas e caixa até o ponto de pesca. Mantém o conjunto em pé e protege os passadores no caminho.",
+  "preco": "",
+  "foto": "images/produtos/porta-vara.webp",
+  "fotoJpg": "images/produtos/porta-vara.jpg",
+  "credito": {
+   "autor": "Wikimedia Commons",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0565Baliuag,_Bulacan_Proper_20.jpg",
+   "texto": "Wikimedia Commons · CC0"
   },
   "sobEncomenda": true
  }

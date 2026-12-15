@@ -849,7 +849,9 @@ function bindAdmin(){
    const nome=ADM_EDIT[i]?.nome||"este produto";
    if(b.dataset.confirm==="1"){
     ADM_EDIT.splice(i,1);marcarSujo();renderAdmin();
-    setStatus("removido da lista — falta publicar no site",true);
+    setStatus("removendo do site…");
+    const ok=await publicar();          /* tira do site na hora, sem passo extra */
+    if(ok) setStatus("removido ✓ — já saiu do site");
    }else{
     b.dataset.confirm="1";b.textContent="Confirmar remoção?";
     setTimeout(()=>{if(b.isConnected){b.dataset.confirm="";b.textContent="Remover"}},5000);

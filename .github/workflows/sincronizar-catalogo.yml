@@ -1,0 +1,45 @@
+name: Sincronizar catálogo
+
+# Mantém uma cópia do catálogo dentro do repositório.
+# Se o serviço do catálogo sair do ar, o site continua mostrando esta cópia.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/sincronizar-catalogo.yml"]
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar o catálogo e gravar produtos.json
+        run: |
+          set -e
+          curl -fsS "https://api.restful-api.dev/objects/ff808181a2289a8e01a2776dce370428" -o /tmp/catalogo.json
+          python3 - <<'PY'
+import json, sys
+d = json.load(open("/tmp/catalogo.json"))
+itens = (d.get("data") or {}).get("itens")
+if not isinstance(itens, list):
+    print("formato inesperado, nada a fazer"); sys.exit(0)
+limpos = [{k: v for k, v in p.items() if k != "__novo"} for p in itens]
+open("produtos.json", "w", encoding="utf-8").write(json.dumps(limpos, ensure_ascii=False, indent=1) + "\n")
+print("itens gravados:", len(limpos))
+PY
+
+      - name: Commitar se mudou
+        run: |
+          if git diff --quiet -- produtos.json; then echo "sem mudanças"; exit 0; fi
+          git config user.name "sincronizar-catalogo"
+          git config user.email "actions@users.noreply.github.com"
+          git add produtos.json
+          git commit -m "Cópia de segurança do catálogo"
+          git push

@@ -1,16 +1,5 @@
 [
   {
-    "id": "teste-spark",
-    "nome": "PRODUTO TESTE — PODE IGNORAR",
-    "categoria": "molinete",
-    "descricao": "Item temporário criado só para testar a publicação pelo cadeado. Vai ser removido em seguida.",
-    "preco": "",
-    "foto": "",
-    "fotoJpg": "",
-    "credito": null,
-    "sobEncomenda": true
-  },
-  {
     "id": "molinete-daiwa-freams-2500",
     "nome": "Molinete Daiwa Freams 2500",
     "categoria": "molinete",

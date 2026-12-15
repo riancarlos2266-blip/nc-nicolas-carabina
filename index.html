@@ -526,7 +526,8 @@ groupUrl:"",
 passwordHash:null,adminPasswordHint:"4 dígitos",
 auth:{salt:"cxvnyeWWuACci+Ff9DhAvw==",hash:"gQTwNejKs2hmIgVGmm31Wvn/1V7iLPyeSodpFadp+H4=",iterations:210000,minLength:4,maxTries:5,lockSeconds:60},
 sessionHours:8,
-github:{owner:"riancarlos2266-blip",repo:"nc-nicolas-carabina",branch:"main",file:"produtos.json"}
+github:{owner:"riancarlos2266-blip",repo:"nc-nicolas-carabina",branch:"main",file:"produtos.json"},
+ dados:"https://api.restful-api.dev/objects/ff808181a2289a8e01a2776dce370428"
 };
 const CATS=[{id:"molinete",nome:"Molinetes"},{id:"carretilha",nome:"Carretilhas"},{id:"varas-linhas",nome:"Varas e linhas"},{id:"anzois",nome:"Anzóis"},{id:"castores-boias",nome:"Boias e castores"},{id:"caixas-acessorios",nome:"Caixas e acessórios"}];
 const S={produtos:[],cart:(()=>{try{return JSON.parse(localStorage.getItem("nc_cart")||"[]")}catch(e){return[]}})(),q:"",cat:"",draft:null};
@@ -562,16 +563,26 @@ function sessaoValida(){const t=Number(sessionStorage.getItem(AUTH_SESSAO)||0);r
 function b64(txt){const b=new TextEncoder().encode(txt);let s="";for(const x of b)s+=String.fromCharCode(x);return btoa(s)}
 
 async function loadProdutos(){
+ let ok=false;
  try{
-  const r=await fetch("produtos.json?t="+Date.now(),{cache:"no-store"});
+  const r=await fetch(CONFIG.dados+"?t="+Date.now(),{cache:"no-store"});
   if(!r.ok)throw new Error("HTTP "+r.status);
-  S.produtos=await r.json();
-  if(window.__pratinho) window.__pratinho.set();
- }catch(e){
-  S.produtos=window.__FALLBACK__||[];
-  if(window.__pratinho) window.__pratinho.set();
-  console.warn("produtos.json indisponível",e);
+  const j=await r.json();
+  const itens=j&&j.data&&Array.isArray(j.data.itens)?j.data.itens:null;
+  if(!itens)throw new Error("formato inesperado");
+  S.produtos=itens;ok=true;
+ }catch(e){ console.warn("catálogo na nuvem indisponível, usando o arquivo do site",e); }
+ if(!ok){
+  try{
+   const r=await fetch("produtos.json?t="+Date.now(),{cache:"no-store"});
+   if(!r.ok)throw new Error("HTTP "+r.status);
+   S.produtos=await r.json();
+  }catch(e){
+   S.produtos=window.__FALLBACK__||[];
+   console.warn("produtos.json indisponível",e);
+  }
  }
+ if(window.__pratinho) window.__pratinho.set();
  render();
 }
 
@@ -793,21 +804,20 @@ function renderAdmin(){
 function setStatus(txt,bad){const e=$("#save-status");e.textContent=txt;e.style.color=bad?"#ff9c8a":"#8fd6a8"}
 
 async function publicar(){
- if(!GH.token()){
-  setStatus("não consegui publicar: a chave do site não está ativa. Use “Baixar produtos.json” enquanto isso.",true);
-  return false;
- }
  const btn=$("#adm-save-all");
  btn.disabled=true;const rotulo=btn.textContent;btn.textContent="Publicando…";
  setStatus("publicando…");
  try{
-  await GH.put(CONFIG.github.file,b64(JSON.stringify(ADM_EDIT,null,2)),"Catalogo: alteracoes pelo painel NC");
+  const itens=ADM_EDIT.map(p=>{const q={...p};delete q.__novo;return q});
+  const r=await fetch(CONFIG.dados,{method:"PUT",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({name:"catalogo-nc",data:{itens:itens}})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
   ADM_EDIT=ADM_EDIT.map(p=>{const q={...p};delete q.__novo;return q});
   S.produtos=JSON.parse(JSON.stringify(ADM_EDIT));
   ADM_SUJO=false;
   render();renderAdmin();
   const h=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
-  setStatus("publicado ✓ às "+h+" — o site atualiza em até 2 minutos");
+  setStatus("publicado ✓ às "+h+" — já está no ar para todo mundo");
   return true;
  }catch(e){
   setStatus("erro ao publicar: "+e.message,true);

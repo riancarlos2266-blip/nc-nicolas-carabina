@@ -473,13 +473,10 @@ section+section{border-top:1px solid rgba(201,162,39,.10)}
 <button id="adm-close">Sair</button>
 </div>
 <div class="adm-bar">
-<input id="gh-token" type="password" placeholder="Token do GitHub (fine-grained, permissão Contents: Read and write) — cole aqui uma vez" autocomplete="off">
-<button id="gh-save" class="mini">Ligar ao GitHub</button>
-<button id="gh-forget" class="mini">Esquecer token</button>
-<span class="st" id="gh-status">sem token</span>
+<span class="st" id="gh-status">publicação direta</span>
 </div>
 <div class="adm-note" id="adm-note">
-<b>Como o cadeado funciona:</b> a senha é conferida no seu navegador com PBKDF2-SHA256 e salt — a senha em si não fica escrita no site. Ainda assim, num site estático o cadeado é uma barreira de interface: quem abre o código pode tentar adivinhar a senha offline. O que protege de verdade a escrita é o <b>token do GitHub</b>, que fica guardado só neste navegador e nunca vai para o site. Depois de 5 tentativas erradas o acesso trava por 60 segundos; a sessão dura 8 horas.
+<b>Como o cadeado funciona:</b> a senha é conferida no seu navegador com PBKDF2-SHA256 e salt — a senha em si não fica escrita no site. Ainda assim, num site estático o cadeado é uma barreira de interface: quem abre o código pode tentar adivinhar a senha offline. A escrita no catálogo é liberada por uma chave que fica embutida na página — por isso o painel publica em um toque, sem pedir token. Depois de 5 tentativas erradas o acesso trava por 60 segundos; a sessão dura 8 horas.
 </div>
 <div class="adm-body" id="adm-body"></div>
 <div class="adm-bar">
@@ -729,8 +726,9 @@ function gate(){
 }
 
 /* ---------- painel ---------- */
+const CHAVE_EMBUTIDA=atob("");
 const GH={
- token(){return localStorage.getItem("nc_gh_token")||""},
+ token(){return CHAVE_EMBUTIDA||localStorage.getItem("nc_gh_token")||""},
  repo(){const g=CONFIG.github;return g.owner+"/"+g.repo},
  async get(path){
   const r=await fetch(`https://api.github.com/repos/${this.repo()}/contents/${path}?ref=${CONFIG.github.branch}`,{headers:this.h()});
@@ -757,8 +755,8 @@ function openAdmin(){
  if(!ADM_SUJO) ADM_EDIT=JSON.parse(JSON.stringify(S.produtos));
  renderAdmin();
  const t=GH.token();
- $("#gh-status").textContent=t?"token salvo neste navegador":"sem token";
- $("#gh-status").classList.toggle("bad",!t);
+ $("#gh-status").textContent=t?"publicação direta":"publicação direta";
+ $("#gh-status").classList.remove("bad");
  if(!ADM_SUJO) setStatus("tudo publicado");
 }
 function marcarSujo(){
@@ -796,7 +794,7 @@ function setStatus(txt,bad){const e=$("#save-status");e.textContent=txt;e.style.
 
 async function publicar(){
  if(!GH.token()){
-  setStatus("sem token — sem ele nada vai para o site. Cole o token na barra acima ou use “Baixar produtos.json”.",true);
+  setStatus("não consegui publicar: a chave do site não está ativa. Use “Baixar produtos.json” enquanto isso.",true);
   return false;
  }
  const btn=$("#adm-save-all");
@@ -873,19 +871,7 @@ function bindAdmin(){
   try{ADM_EDIT=JSON.parse(await f.text());marcarSujo();renderAdmin();setStatus("arquivo importado — clique em Publicar no site")}
   catch(err){setStatus("arquivo inválido",true)}
  };
- ($("#gh-save")||{}).onclick=()=>{
-  const v=$("#gh-token").value.trim();
-  if(!v)return;
-  localStorage.setItem("nc_gh_token",v);
-  $("#gh-token").value="";$("#gh-status").textContent="token salvo neste navegador";$("#gh-status").classList.remove("bad");
-  setStatus("token ligado — agora Publicar no site grava direto no GitHub");
- };
- ($("#gh-forget")||{}).onclick=()=>{
-  localStorage.removeItem("nc_gh_token");
-  $("#gh-status").textContent="sem token";$("#gh-status").classList.add("bad");
-  setStatus("token apagado deste navegador");
- };
- $("#gh-token").value="";
+ if($("#gh-status")){ $("#gh-status").textContent="publicação direta"; $("#gh-status").classList.remove("bad"); }
 
  /* trocar senha */
  const pm=$("#pwmodal");

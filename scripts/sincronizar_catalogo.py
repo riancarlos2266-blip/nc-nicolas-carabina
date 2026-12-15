@@ -5,7 +5,8 @@ import urllib.request
 
 URL = "https://api.restful-api.dev/objects/ff808181a2289a8e01a2776dce370428"
 
-with urllib.request.urlopen(URL, timeout=30) as r:
+req = urllib.request.Request(URL, headers={"User-Agent": "nc-catalogo-sync/1.0"})
+with urllib.request.urlopen(req, timeout=30) as r:
     d = json.load(r)
 
 itens = (d.get("data") or {}).get("itens")

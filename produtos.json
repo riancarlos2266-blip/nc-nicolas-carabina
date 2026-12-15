@@ -421,5 +421,15 @@
     "preco": "",
     "etiqueta": "",
     "sobEncomenda": true
+  },
+  {
+    "id": "novo-mxo1fm36",
+    "nome": "PRODUTO TESTE PAINEL",
+    "categoria": "molinete",
+    "descricao": "Item de teste do fluxo novo do painel. Vai ser retirado no mesmo teste.",
+    "preco": "199,90",
+    "etiqueta": "Destaque",
+    "sobEncomenda": true,
+    "__novo": true
   }
 ]
